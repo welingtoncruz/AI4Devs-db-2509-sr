@@ -9,6 +9,8 @@
         "build": "tsc",
         "prisma:init": "npx prisma init",
         "prisma:generate": "npx prisma generate",
+        "prisma:studio": "npx prisma studio",
+        "prisma:test": "node scripts/test-schema.js",
         "start:prod": "npm run build && npm start",
         "test": "jest" 
     },
